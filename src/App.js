@@ -12,7 +12,7 @@ function App() {
       <Navbar/>
         <div>
             <header className="App-header">
-                <h1 className="h1-main">Coming Soon</h1>
+                <h1 className="h1-main">Coming Sooner Than You Think</h1>
                 <img src={logo} style={{height: "200px", paddingTop: "30px"}} alt="logo"/>
                 {/*<div className="progress">*/}
                 {/*    <ProgressBar width='100%' height={35} baseBgColor="white" labelColor="#FFD744" bgColor="#FFD744"*/}
